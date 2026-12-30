@@ -77,3 +77,14 @@ __recovery/
 
 # Castalia statistics file (since XE7 Castalia is distributed with Delphi)
 *.stat
+
+.env
+config.ini
+*.o
+*.ppu
+*.exe
+*.out
+*.log
+lib/
+backup/
+n8n_chat_cli

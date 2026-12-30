@@ -5,8 +5,11 @@
 [![C](https://img.shields.io/badge/C-libcurl%20CLI-555555?style=for-the-badge&logo=c&logoColor=white)](#)
 [![n8n](https://img.shields.io/badge/n8n-Webhook%20AI%20Agent-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/)
 
-**ES:** Cliente de chat nativo para PC desarrollado en **Lazarus / Free Pascal (compatible con Delphi)** junto con una utilidad CLI en **C (`libcurl`)**, diseñado para conversar en tiempo real con un **agente de IA en n8n** mediante **Webhook HTTP/HTTPS**.  
+**Author / Autor:** Melchor Armando Morales García
+
 **EN:** Native PC chat client built in **Lazarus / Free Pascal (Delphi-compatible)** alongside a lightweight **C (`libcurl`)** CLI utility, designed to interact in real time with an **n8n AI Agent** via **HTTP/HTTPS Webhooks**.
+
+**ES:** Cliente de chat nativo para PC desarrollado en **Lazarus / Free Pascal (compatible con Delphi)** junto con una utilidad CLI en **C (`libcurl`)**, diseñado para conversar en tiempo real con un **agente de IA en n8n** mediante **Webhook HTTP/HTTPS**.  
 
 ---
 

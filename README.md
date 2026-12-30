@@ -36,3 +36,10 @@ flowchart LR
 | **Form Layout (Delphi / Lazarus)** | DFM / LFM | Visual definition of the desktop chat window / Definición visual de la ventana de chat | `lazarus-n8n-chat/uMainChat.dfm` / `uMainChat.lfm` |
 | **CLI Test Client** | C + `libcurl` | Lightweight terminal chat client for webhook debugging / Cliente ligero de consola para depuración del webhook | `c-webhook-cli/n8n_chat_cli.c` |
 | **Config Template** | INI / `.env` | Stores Webhook URL, auth header, and timeout / Almacena la URL del Webhook, cabecera de autenticación y timeout | `lazarus-n8n-chat/config.ini.example` |
+
+---
+Documentación técnica / Technical Docs (EN/ES)
+
+    docs/01-desktop-webhook-architecture.md — Desktop-to-n8n webhook communication, session persistence, and error handling.
+
+    docs/02-n8n-agent-contract.md — Webhook node configuration, authentication headers, and response mapping.

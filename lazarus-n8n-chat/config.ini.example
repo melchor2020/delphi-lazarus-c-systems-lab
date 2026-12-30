@@ -1,0 +1,5 @@
+[n8n]
+WebhookUrl=https://YOUR_N8N_INSTANCE/webhook/ai-chat
+ApiKey=CHANGE_ME_OPTIONAL_HEADER_TOKEN
+SessionId=pc-melchor-001
+TimeoutMs=15000

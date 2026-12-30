@@ -1,0 +1,99 @@
+object frmMainChat: TfrmMainChat
+  Left = 320
+  Height = 560
+  Top = 140
+  Width = 760
+  Caption = 'n8n AI Agent Chat - Desktop Client (Lazarus)'
+  ClientHeight = 560
+  ClientWidth = 760
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.2.0.0'
+  object pnlTop: TPanel
+    Left = 0
+    Height = 48
+    Top = 0
+    Width = 760
+    Align = alTop
+    BevelOuter = bvNone
+    ClientHeight = 48
+    ClientWidth = 760
+    TabOrder = 0
+    object lblWebhook: TLabel
+      Left = 12
+      Height = 15
+      Top = 16
+      Width = 78
+      Caption = 'Webhook URL:'
+      ParentColor = False
+    end
+    object edtWebhookUrl: TEdit
+      Left = 104
+      Height = 23
+      Top = 12
+      Width = 644
+      Anchors = [akTop, akLeft, akRight]
+      TabOrder = 0
+    end
+  end
+  object memChat: TMemo
+    Left = 0
+    Height = 432
+    Top = 48
+    Width = 760
+    Align = alClient
+    ReadOnly = True
+    ScrollBars = ssAutoVertical
+    TabOrder = 1
+  end
+  object pnlBottom: TPanel
+    Left = 0
+    Height = 80
+    Top = 480
+    Width = 760
+    Align = alBottom
+    BevelOuter = bvNone
+    ClientHeight = 80
+    ClientWidth = 760
+    TabOrder = 2
+    object lblStatus: TLabel
+      Left = 12
+      Height = 15
+      Top = 52
+      Width = 68
+      Caption = 'Ready / Listo'
+      ParentColor = False
+    end
+    object edtMessage: TEdit
+      Left = 12
+      Height = 23
+      Top = 14
+      Width = 540
+      Anchors = [akTop, akLeft, akRight]
+      OnKeyDown = edtMessageKeyDown
+      TabOrder = 0
+    end
+    object btnSend: TButton
+      Left = 564
+      Height = 29
+      Top = 10
+      Width = 90
+      Anchors = [akTop, akRight]
+      Caption = 'Enviar'
+      Default = True
+      OnClick = btnSendClick
+      TabOrder = 1
+    end
+    object btnClear: TButton
+      Left = 662
+      Height = 29
+      Top = 10
+      Width = 86
+      Anchors = [akTop, akRight]
+      Caption = 'Limpiar'
+      OnClick = btnClearClick
+      TabOrder = 2
+    end
+  end
+end
